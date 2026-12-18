@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 211/2000 Z. z., o slobodnom prístupe k informáciám
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Zákon o slobode informácií** — základný predpis upravujúci právo na prístup k informáciám vo verejnej správe. Zákon nadobudol účinnosť 1. januára 2001. Má 49 paragrafových jednotiek (§ 1 – § 33b).
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **4. 2. 2026**). Nevyužíva žiadnu živú právnu databázu. Judikatúra a kazuistika budú doplnené neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **4. 2. 2026**). Nevyužíva žiadnu živú právnu databázu.
 
 ## Základné údaje
 
