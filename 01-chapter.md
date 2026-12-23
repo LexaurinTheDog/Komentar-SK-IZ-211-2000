@@ -514,6 +514,11 @@ Odsek 3 dopĺňa rovnaké pravidlo, aké pozná § 8 ods. 2 vo vzťahu k bankov�
 >
 > *(4) Vykonávanie kontroly, dohľadu alebo dozoru orgánom verejnej moci podľa osobitných predpisov24b) nemôže byť dôvodom na nesprístupnenie informácie, ktorá vznikla pred začatím kontroly, dohľadu alebo dozoru, ak jej sprístupnenie nezakazujú osobitné predpisy.24b)*
 
+**Judikatúra (z miestnych zdrojov) — § 11**
+
+- <a name="jud-sk-159110"></a>*NS SR* [4Sžo/72/2015](https://www.nsud.sk/data/att/76b/660982.a53513.pdf#page=6) — 2016-03-01, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-4Sžo-72-2015.md) · Historická citácia. [Znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2000/211/20160101.html#paragraf-11) sa líši od znenia v komentári.
+  > „Účelom ustanovenia § 11 zákona č. 211/2000 Z.z. o slobode informácií je chrániť informácie týkajúce sa (okrem iných) výkonu kontroly orgánov verejnej moci podľa osobitných predpisov.“
+
 **Výklad:**
 
 § 11 obsahuje zbernú kategóriu ďalších desiatich dôvodov, pre ktoré povinná osoba obmedzí alebo úplne odmietne sprístupnenie informácie, doplnenú troma korekčnými odsekmi, ktoré tieto dôvody v konkrétnych situáciách zužujú alebo vylučujú ich uplatnenie. Písmeno a) chráni informácie odovzdané povinnej osobe treťou osobou, ktorá k tomu nemala zákonnú povinnosť a ktorá so sprístupnením písomne na výzvu vyjadrila nesúhlas – zákon tu zavádza aj procesnú fikciu súhlasu pri mlčaní tejto osoby dlhšom ako sedem dní (za predpokladu, že bola o tomto následku vo výzve výslovne poučená), čím vyvažuje ochranu záujmov tretej osoby s funkčnosťou celého systému sprístupňovania. Písmeno b) rieši prípady, keď je informácia zverejňovaná podľa iného zákona vo vopred stanovenej dobe – dôvod na odmietnutie podľa tohto zákona trvá iba do uplynutia tejto doby, po jej uplynutí sa uplatní všeobecný režim. Písmeno c) chráni duševné vlastníctvo, avšak s výslovnou možnosťou prekonania tejto prekážky súhlasom oprávnenej osoby.

@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 211/2000 Z. z., o slobodnom prístupe k informáciám
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému Zákonu o slobode informácií — základnému predpisu upravujúcemu právo na prístup k informáciám vo verejnej správe, so **49 paragrafovými jednotkami** (§ 1 – § 33b) s doslovným znením a vecným výkladom.
 
 Konsolidované znenie k **4. 2. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2000/211/20260204.html).
@@ -10,7 +12,7 @@ Viz [INDEX.md](INDEX.md) — kompletní přehled kapitol. Podrobný popis metód
 
 ## Metóda
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy. Judikatúra a kazuistika nie sú v tejto verzii komentára zahrnuté — budú doplnené v samostatnej neskoršej fáze, rovnako ako u sesterských komentárov tohto autora.
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy.
 
 ## Licencia
 
