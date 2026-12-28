@@ -24,6 +24,13 @@ Tretí odsek má zásadný praktický význam: postúpením sa lehota na vybaven
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžik/1/2018](https://obcan.justice.sk/content/public/item/c4b28e4c-a325-45bc-9f6e-a9fc30459d1f) — 30. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžik-1-2018.md)
+  > „V danom prípade je taktiež pravdou, že sťažovateľ nemal možnosť voči oznámeniu o postúpení žiadosti podať opravný prostriedok v zmysle § 19 zákona č. 211/2000 Z.z. a preto by do úvahy prichádzal i možný prieskum tohto oznámenia v správnom súdnictve.“
+  >
+  > „Z vyššie uvedeného možno podľa názoru kasačného súdu bez akýchkoľvek pochybností vyvodiť záver o dôvodnosti postupu žalovaného, ktorý podľa § 15 ods. 1 zákona č. 211/2000 Z.z. postúpil žiadosť sťažovateľa vecne príslušnému ministerstvu školstva, keďže o tejto žiadosti ako celku bolo rozhodnuté (aj keď inou povinnou osobou).“
+
 ### § 16 — Spôsob sprístupnenia informácií na žiadosť
 
 > **§ 16**
@@ -87,6 +94,11 @@ Tretí odsek kladie na povinnú osobu procesnú povinnosť informovať žiadate�
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/6/2024](https://obcan.justice.sk/content/public/item/407b371d-8c9e-4f20-b887-3eb4444d1b01) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-6-2024.md)
+  > „O vytvorenie novej informácie však nepôjde v prípade, kedy v súvislosti s vybavením príslušnej žiadosti sa vyžaduje vyhľadávanie vo viacerých dokumentoch, čo býva pomerne často spojené s časovou náročnosťou, nakoľko takéto prekážky predpokladajú použitie inštitútu predĺženia lehoty na sprístupnenie informácie, tak ako to predpokladá § 17 ods. 2 zákona č. 211/2000 Z.z.“
+
 ### § 18 — Vybavenie žiadosti a vydanie rozhodnutia
 
 > **§ 18**
@@ -117,6 +129,15 @@ Nadriadená alebo kontrolujúca povinná osoba je pri rozhodovaní o podnete ča
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/28/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-28-2025.md)
+  > „Úvodom kasačný súd konštatuje, že pokiaľ povinná osoba … nesprístupní požadované informácie čo i len z časti, musí tak urobiť písomným rozhodnutím vydaným podľa § 18 ods. 2 zákona č. 211/2000 Z. z. v zákonnej lehote. Pokiaľ povinná osoba (hoci v zákonnej lehote) vybaví žiadosť len neformálne (teda nie rozhodnutím s náležitosťami podľa § 47 správneho poriadku) a z neformálnej odpovede sa žiadateľ nedozvie dôvody nevyhovenia žiadosti (zákonný dôvod nevyhovenia s odkazom na konkrétne ustanovenia zákona odôvodňujúce zvolený postup), nie je možné takúto odpoveď ani podľa obsahu (§ 19 ods. 2 správneho poriadku) považovať za rozhodnutie o nesprístupnení informácie. Potom sa predpokladá, že vydala rozhodnutie, ktorým odmietla poskytnúť informáciu (§ 18 ods. 3 zákona č. 211/2000 Z. z.), pričom takéto rozhodnutie, vzhľadom na jeho fiktívnu povahu a s tým spojenú absenciu základných formálnych i obsahových náležitostí, je nepreskúmateľné, a preto nezákonné.“
+- *NSS SR* [6Svk/2/2022](https://obcan.justice.sk/content/public/item/36f60a7a-b80c-409a-8506-6272923899fe) — 24. 5. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-2-2022.md)
+  > „V tejto súvislosti najvyšší správny súd uvádza, že inštitút fiktívneho rozhodnutia umožňuje žiadateľovi domáhať sa napriek nečinnosti povinnej osoby svojho práva a podať proti fiktívnemu rozhodnutiu odvolanie, opravný prostriedok, respektíve žalobu na súd. Povinným osobám však zákon č. 211/2000 Z. z. neumožňuje zostať nečinný, naopak výslovne im v § 18 ods. 2 ukladá povinnosť vždy o nesprístupnení informácii vydať písomné rozhodnutie. Nečinnosť povinnej osoby a spoliehanie sa na vznik fiktívneho rozhodnutia je vždy porušením zákona zo strany povinnej osoby.“
+- *NS SR* [8Sžik/1/2020](https://obcan.justice.sk/content/public/item/76cc3254-a845-42b1-ae58-87d884ba8a6c) — 27. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Sžik-1-2020.md)
+  > „Podľa názoru kasačného súdu, vzhľadom na vyššie uvedené skutočnosti nejde o rozhodnutie v zmysle § 18 ods. 2 zákona č. 211/2000 Z.z. v spojení s § 47 Správneho poriadku, ak povinná osoba oznámi žiadateľovi elektronickou poštou ( emailom ), ako tomu bolo v predmetnom prípade ( príp. telefonicky ), že mu informácie nesprístupní a prípadne aj uvedie dôvody nesprístupnenia informácii. Rozhodnutie sa totiž vyznačuje tým, že je obsiahnuté na listine. V takomto prípade sa táto odpoveď neberie do úvahy a predpokladá sa, že povinná osoba nevydala písomné rozhodnutie ( § 18 ods. 2 zákona č. 211/2000 Z.z. ), v dôsledku čoho po uplynutí zákonnej lehoty vzniká fikcia zamietavého rozhodnutia“
+
 ### § 19 — Opravné prostriedky
 
 > **§ 19**
@@ -136,6 +157,17 @@ O odvolaní rozhoduje nadriadený orgán povinnej osoby. Zákon výslovne rieši
 Odvolací orgán má na rozhodnutie tiež 15 dní. Vecne môže buď odvolaniu vyhovieť a sám zmeniť rozhodnutie povinnej osoby (ak má požadovanú informáciu k dispozícii, priamo ju sprístupní), alebo napadnuté rozhodnutie zrušiť a vec vrátiť povinnej osobe na nové konanie — v tom prípade sa lehota na vybavenie žiadosti počíta znovu podľa § 17. Aj tu platí fikcia: ak odvolací orgán v lehote nerozhodne, predpokladá sa, že odvolanie zamietol a pôvodné rozhodnutie potvrdil, pričom za deň doručenia tejto fiktívnej potvrdzujúcej rozhodnutia sa považuje druhý deň po uplynutí lehoty. Táto dvojitá fikcia (negatívne rozhodnutie prvostupňového orgánu aj zamietnutie odvolania) zaisťuje, že žiadateľ sa v žiadnej fáze konania nemôže ocitnúť bez možnosti súdneho prieskumu pre absenciu formálneho rozhodnutia.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/23/2024](https://obcan.justice.sk/content/public/item/7f103b19-3c1b-4ebf-bd8d-de7077541cfe) — 18. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-23-2024.md)
+  > „Až v tomto okamihu, po predložení veci odvolaciemu orgánu, začína odvolaciemu orgánu plynúť 15-dňová lehota na rozhodnutie o odvolaní zakotvená v § 19 ods. 3 zákona č. 211/2000 Z. z., pretože až v tomto štádiu odvolacieho konania sa uplatní zásada lex specialis derogat legi generali (osobitný zákon alebo ustanovenie ruší všeobecný zákon alebo ustanovenie). Inak povedané, odvolací správny orgán je povinný o odvolaní rozhodnúť v lehote 15 dní od jeho doručenia od prvostupňového správneho orgánu, ktorý už prípadne vykonal potrebné úkony v zmysle § 57 ods. 1 Správneho poriadku v spojení s § 22 ods. 1 zákona č. 211/2000 Z. z.“
+- *NS SR* [7Sžik/1/2020](https://obcan.justice.sk/content/public/item/c08c1a2c-dfe3-48f9-a1ee-bb729ae05405) — 30. 6. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžik-1-2020.md)
+  > „Tak ako už bolo judikované možno opätovne zdôrazniť, že účelom zavedenia inštitútu fiktívneho rozhodnutia (§ 18 ods. 3 a § 19 ods. 3 zákona č. 211/2000 Z. z. o slobodnom prístupe k informáciám) nebolo „legalizovať" nečinnosť povinných osôb pri rozhodovaní o žiadostiach podľa tohto zákona, ale poskytnúť ochranu tomu, kto sa obrátil so žiadosťou na povinnú osobu o sprístupnenie informácií. Fikcia rozhodnutia predstavuje reálnu neexistenciu rozhodnutia a je nástrojom proti nečinnosti povinnej osoby.“
+  >
+  > „Nemožno však opomínať skutočnosť, že konanie podľa zákona o slobodnom prístupe k informáciám je dvojinštančné, a preto nemožno vydanie vecného rozhodnutia (hoci prvostupňového) vo veci považovať za postačujúce.“
+- *NSS SR* [4Svk/8/2023](https://obcan.justice.sk/content/public/item/e49bc586-e1b6-4197-9479-2f49def14674) — 30. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-8-2023.md)
+  > „Treba opakovane zdôrazniť, že inštitút fiktívneho rozhodnutia je subsidiárnym, umelo vytvoreným inštitútom, existencia ktorého je podmienená neexistenciou reálneho a objektívne rozpoznateľného rozhodnutia“
 
 ### § 20 — Evidencia žiadostí
 

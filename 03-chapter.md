@@ -79,6 +79,13 @@ Odsek 3 spresňuje rozsah pôsobnosti celej skupiny ustanovení o opakovanom pou
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/37/2025](https://obcan.justice.sk/content/public/item/8fdbd3d8-f562-47e6-bd94-6be71f9d2afb) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-37-2025.md)
+  > „Zákon č. 211/2000 Z. z. osobitne nerieši dobu od podania odvolania (rozkladu) povinnej osobe do predloženia odvolania (rozkladu) odvolaciemu orgánu, preto je potrebné postupovať v zmysle ustanovenia § 57 ods. 2 správneho poriadku v spojení s § 22 ods. 1 zákona č. 211/2000 Z. z. … Z uvedeného ustanovenia vyplýva, že na právne situácie neupravené zákonom č. 211/2000 Z. z. sa subsidiárne aplikuje správny poriadok a odvolacie konanie je takýmto spôsobom subsidiárne upravené práve v správnom poriadku.“
+  >
+  > „Podľa názoru najvyššieho správneho súdu zmienená subsidiárna aplikácia správneho poriadku aj na konanie podľa zákona č. 211/2000 Z. z. je v súlade s princípom dobrej verejnej správy.“
+
 ### § 22a — Transpozičné ustanovenie
 
 > **§ 22a**
@@ -92,6 +99,12 @@ Ide o štandardnú transpozičnú klauzulu, ktorou zákonodarca deklaruje, že z
 Vzhľadom na obsah ostatných ustanovení tejto kapitoly (najmä § 21k, § 21l a § 22e až § 22g, ktoré sa vzťahujú na opakované použitie informácií verejného sektora) možno predpokladať, že príloha, na ktorú § 22a odkazuje, obsahuje predovšetkým smernice Európskej únie upravujúce opakované použitie informácií verejného sektora (tzv. smernice PSI/Open Data), keďže práve táto oblasť zákona nesie najvýraznejšie stopy transpozície práva Únie (odkazy na vykonávacie právne záväzné akty Európskej komisie, pojem „súbor informácií s vysokou hodnotou“ a podobne).
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/3/2022](https://obcan.justice.sk/content/public/item/da750f93-f03d-4544-805d-1a03fa98cf4f) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-3-2022.md)
+  > „Smernica je s odkazom na ustanovenie čl. 249 Zmluvy o založení ES a § 22a zákona č. 211/2000 Z. z., ako aj jeho prílohy, v celosti súčasťou slovenského právneho poriadku a možno sa dovolávať jej prednostného účinku.“
+  *Poznámka:* Súd sa vyjadroval k smernici o opakovanom použití informácií verejného sektora, ktorej čl. 5 v predchádzajúcom texte citoval.
 
 ### § 22b — Časová pôsobnosť pri povinnom zverejňovaní zmlúv súvisiacich s majetkom
 

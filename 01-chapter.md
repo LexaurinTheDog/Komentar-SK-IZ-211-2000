@@ -48,6 +48,14 @@ Odsek 3 rozširuje okruh povinných osôb dvoma smermi. Po prvé, výslovne ozna
 
 Odsek 4 napokon ponecháva priestor pre osobitné zákony, aby povinnosť sprístupňovať informácie rozšírili na akúkoľvek ďalšiu fyzickú alebo právnickú osobu bez ohľadu na to, či spĺňa kritériá odsekov 1 až 3 – ide o otvorenú, nevyčerpávajúcu klauzulu, ktorá umožňuje zákonodarcovi flexibilne reagovať na potrebu transparentnosti v konkrétnych oblastiach (napríklad pri subjektoch hospodáriacich s verejnými zdrojmi mimo klasickej štátnej správy) bez potreby novelizovať priamo tento zákon.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sži/4/2014](https://obcan.justice.sk/content/public/item/a868f2ac-5388-474c-ad0e-c9affd873ef1) — 12. 3. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sži-4-2014.md)
+  > „Z ustanovenia § 2 ods. 1 zákona č. 211/2000 Z.z. vyplýva, že povinné osoby majú informačnú povinnosť v právnom režime tohto zákona v rozsahu zverených úsekov štátnej správy, samosprávy, alebo zákonom prenesenej verejnej správy. Záverečná formulácia v § 2 ods. 1 zákona č. 211/2000 Z.z. túto priamu súvislosť potvrdzuje. V oblasti prevádzkovej, vnútornej činnosti orgánov verejnej správy senát nezistil právny základ na poskytnutie informácie v režime zákona č. 211/2000 Z.z.“
+- *NS SR* [3Sži/2/2016](https://obcan.justice.sk/content/public/item/629b5579-f9f4-4f6d-a9ca-f96d271d87cf) — 12. 7. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sži-2-2016.md)
+  > „Žalovaný spadá do kategórie povinných osôb podľa § 2 ods. 3 zákona č. 211/2000 Z.z., a preto má v zmysle § 3 ods. 2 zákona č. 211/2000 Z.z. povinnosť sprístupňovať informácie o hospodárení s verejnými prostriedkami, ktoré vybraté poistné na verejné zdravotné poistenie nepochybne je.“
+  *Poznámka:* Žalovaným bola zdravotná poisťovňa.
+
 ### § 3 — Právo na informácie a jeho hranice
 
 > **§ 3**
@@ -77,6 +85,17 @@ Odsek 2 zavádza výrazne užší rozsah povinnosti pre osobitnú skupinu povinn
 Odsek 3 zakotvuje jednu zo základných zásad celého zákona – zásadu bezdôvodnosti žiadosti. Žiadateľ nemusí preukazovať právny ani žiadny iný (napr. legitímny) dôvod či záujem, pre ktorý informáciu požaduje; povinná osoba sa teda nesmie pýtať „prečo“ a odmietnutie informácie z dôvodu neuvedenia či nepresvedčivosti motívu žiadosti je v rozpore so zákonom. Odsek 4 dopĺňa modernizačný prvok – povinnosť zverejňovať a sprístupňovať informácie aj vo forme otvorených údajov (strojovo spracovateľný formát), avšak iba „ak to technické podmienky povinnej osoby umožňujú“, teda ide o povinnosť podmienenú, nie absolútnu.
 
 Odsek 5 rieši otázku ďalšieho šírenia raz získanej informácie. Základným pravidlom je, že kto informáciu zákonne získal (zverejnením alebo sprístupnením), je oprávnený ju ďalej šíriť, a pokiaľ ju šíri v pôvodnom, nezmenenom obsahu, nemožno voči nemu z tohto dôvodu uplatňovať žiadne nároky ani ho postihovať. Zákon však z tejto ochrany šíriteľa vyníma tri citlivé kategórie informácií, pri ktorých bolo pôvodné sprístupnenie žiadateľovi podmienené osobitným súhlasom dotknutej osoby alebo osobitným právnym titulom podľa § 11 ods. 1 písm. a) alebo c) – informácie o osobnosti a súkromí fyzickej osoby, osobné údaje a informácie sprístupnené len vďaka súhlasu tretej osoby. Zmysel tejto výnimky je zrejmý: súhlas dotknutej osoby smeroval iba k jej sprístupneniu konkrétnemu žiadateľovi, nie k jej ďalšiemu masovému šíreniu, a preto sa naň ochrana šíriteľa podľa prvej vety nevzťahuje.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/3/2022](https://obcan.justice.sk/content/public/item/da750f93-f03d-4544-805d-1a03fa98cf4f) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-3-2022.md)
+  > „Ako už bolo uvedené, podľa citovaného § 3 ods. 1 zákona č. 211/2000 Z. z. je prvotným predpokladom vzniku subjektívneho práva žiadateľa voči povinnej osobe na informáciu to, aby povinná osoba žiadanými informáciami disponovala.“
+- *NSS SR* [6Svk/2/2022](https://obcan.justice.sk/content/public/item/36f60a7a-b80c-409a-8506-6272923899fe) — 24. 5. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-2-2022.md)
+  > „Najvyšší správny súd na úvod považuje za potrebné uviesť, že pojem „informácia" zákon č. 211/2000 Z. z. nedefinuje, avšak z hľadiska všeobecného možno informáciu vymedziť ako určitú správu posielanú odosielateľom príjemcovi, bez ohľadu na to, či vo forme listinnej (materializovanej) alebo vo forme elektronickej (imaterializovanej). Povinná osoba však nie je povinná sprístupniť akúkoľvek žiadanú informáciu.“
+  >
+  > „V kontexte s prejednávanou vecou najvyšší správny súd ďalej uvádza, že povinná osoba je povinná poskytovať informácie, ktoré má k dispozícii, teda informácie, ktoré v súvislosti s výkonom svojej činnosti používa, využíva, prípadne s nimi pracuje.“
+- *NSS SR* [4Sžik/2/2020](https://obcan.justice.sk/content/public/item/148b9fc9-0d45-44d1-af53-9ea2286e73f5) — 29. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžik-2-2020.md)
+  > „Kasačný súd sa musí prikloniť k názoru krajského súdu, ktorý správne posúdil, že sťažovateľka žiadala o poskytnutie informácií, ktoré boli v čase podania žiadosti neznámymi skutočnosťami, povinná osoba ich nemala v dispozícii a musela by ich vyhľadať a spracovať, pričom s odkazom na ustanovenia § 3 ods. 1 a 3 zákona č. 211/2000 Z.z. jej povinnosť vytvárať nové informácie na základe sťažovateľkou naformulovaných požiadaviek neukladá.“
 
 ### § 4 — Vymedzenie niektorých pojmov
 
@@ -396,6 +415,14 @@ Táto úľava však nie je absolútna – odsek 2 chráni žiadateľa pred situ�
 
 Za § 7 zákon uvádza nadpis oddielu „Obmedzenia prístupu k informáciám“, ktorý uvádza nasledujúcu skupinu ustanovení (§ 8 až § 12): kým doterajšie ustanovenia kapitoly upravovali rozsah a spôsob (aktívneho aj pasívneho) sprístupňovania informácií, táto skupina ustanovení naopak vymedzuje jednotlivé dôvody, pre ktoré povinná osoba požadovanú informáciu nesprístupní alebo jej sprístupnenie obmedzí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/53/2015](https://obcan.justice.sk/content/public/item/bb8bec9d-c822-414b-8b9f-4ef2b1c8d905) — 26. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-53-2015.md)
+  > „odvolací súd sa stotožnil s názorom krajského súdu, že sa jedná o štandardné žiadosti o poskytnutie informácií vyplývajúce zo všeobecne platných právnych predpisov, resp. vnútorných predpisov žalovaného, čo bolo v konečnom dôsledku uvedené aj v preskúmavaných rozhodnutiach samotným žalovaným a preto, ak žalobca na sprístupnení týchto informácií trval a tieto mali byť aj podľa obsahu preskúmavaných rozhodnutí verejne prístupné na webovom sídle Univerzity Komenského v Bratislave, tak potom bolo povinnosťou žalovaného tieto informácie žalobcovi v adekvátnom rozsahu poskytnúť v zmysle § 7 ods. 2 zákona č. 211/2000 Z.z.. Dané informácie totižto mohli byť žalobcovi poskytnuté bez nutnosti ich vytvárania alebo spracovávania povinnou osobou.“
+- *NSS SR* [5Sžik/3/2020](https://obcan.justice.sk/content/public/item/ed5233f7-7912-45ba-83b7-df3ac460df6f) — 16. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžik-3-2020.md)
+  > „Obmedzenie sprístupnenia informácie v zmysle § 11 ods. 1 písm. b/ zákona č. 211/2000 Z. z. má slúžiť na zamedzenie nadmernej administratívnej záťaži povinnej osoby a umožňuje jej odmietnuť sprístupnenie informácií zverejňovaných touto povinnou osobou podľa osobitného zákona. Postihuje odlišné situácie ako § 7 zákona č. 211/2000 Z. z., ktorý predpokladá informovanie o zverejnení informácií a dáva žiadateľovi možnosť trvať na sprístupnení informácií. Zákon č. 211/2000 Z. z. teda podľa § 7 umožňuje sprístupnenie informácií zverejňovaných povinnou osobou podľa § 5 a 6 zákona č. 211/2000 Z. z. a iných informácií, ktoré už zverejnila povinná osoba dobrovoľne a na druhej strane podľa tohto ustanovenia zavádza obmedzenie práva na informácie, ak už boli (a naďalej sú) zverejnené povinnou osobou podľa osobitného zákona.“
+  *Poznámka:* Súd tu preberá výklad z komentárovej literatúry (Ikrényi a kol., 2015), na ktorú výslovne odkazuje.
+
 ### § 8 — Ochrana utajovaných skutočností
 
 > **§ 8**
@@ -413,6 +440,13 @@ Za § 7 zákon uvádza nadpis oddielu „Obmedzenia prístupu k informáciám“
 Ustanovenie zároveň kladie na povinnú osobu procesnú požiadavku – odmietnutie musí byť sprevádzané „uvedením odkazu na príslušný právny predpis“, teda povinná osoba nemôže informáciu odmietnuť len všeobecným tvrdením o utajení, ale musí označiť konkrétny právny základ tohto utajenia. Táto požiadavka umožňuje žiadateľovi (a prípadne aj orgánu preskúmavajúcemu rozhodnutie o odmietnutí) overiť dôvodnosť odmietnutia.
 
 Odsek 2 obsahuje dôležité prepojenie s § 5a: zverejnenie povinne zverejňovanej zmluvy v Centrálnom registri zmlúv sa výslovne nepovažuje za porušenie alebo ohrozenie bankového tajomstva. Bez tejto výnimky by mohlo bankové tajomstvo (napríklad pri zmluvách s finančnými inštitúciami v štátnom vlastníctve) slúžiť ako obchádzková cesta, ktorou by sa transparentnosť podľa § 5a mohla systematicky vyprázdňovať – zákon preto explicitne vylučuje kolíziu medzi oboma režimami v prospech transparentnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/11/2023](https://obcan.justice.sk/content/public/item/db3d0a8c-c62d-4627-8e58-bf70c02c2c08) — 30. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-11-2023.md)
+  > „Zákon o slobodnom prístupe k informáciám predstavuje najvšeobecnejšiu a zároveň najkomplexnejšiu úpravu, ktorá je prejavom ústavne garantovaného práva na informácie v zmysle čl. 26 Ústavy SR. To však nevylučuje, aby iné právne predpisy vydané v súlade s čl. 26 ods. 1 a 4 Ústavy SR obsahovali obmedzenia, ktoré nemusia vždy korešpondovať s kategóriami pokrytými v § 8 až 11 zákona č. 211/2000 Z. z., obsahujúcimi explicitné obmedzenie práva na prístup k informáciám. Súdy prostredníctvom svojej rozhodovacej činnosti deklarovali koncepciu implicitného obmedzenia prístupu k informáciám, v zmysle ktorej obmedzenie sprístupnenia informácií vyplýva aj z iných právnych predpisov, nielen zo zákona o slobodnom prístupe k informáciám“
+  >
+  > „Túto koncepciu súdna prax, vrátane ÚS SR, opakovane potvrdzuje, avšak vyžaduje, aby bol implicitný zákaz poskytnutia informácie vždy zrozumiteľne odôvodnený v rozhodnutí, ktorým sa žiadosti nevyhovuje.“
 
 ### § 9 — Ochrana osobnosti a osobných údajov
 
@@ -452,6 +486,15 @@ Odsek 3 predstavuje kľúčovú protiváhu k odsekom 1 a 2 – zavádza povinnos
 
 Odsek 4 zavádza osobitné, prísnejšie obmedzenie pre podskupinu osôb v postavení „nadriadeného v služobnom pomere“ (typicky vedúci príslušníci bezpečnostných zborov) – aj údaje v rozsahu a na účel podľa odseku 3 sa u nich sprístupnia iba vtedy, ak to nie je v rozpore s ich zákonnou povinnosťou mlčanlivosti a súčasne sprístupnenie neohrozí bezpečnosť či obranu Slovenskej republiky, ochranu verejného poriadku alebo plnenie úloh dotknutých osôb či orgánov. Osobitne dôležitá je záverečná časť vety, podľa ktorej sa v tomto prípade nepoužije § 13 – teda na rozdiel od štandardného pravidla, podľa ktorého zákonné sprístupnenie informácie nikdy nie je porušením mlčanlivosti, sa pri tejto úzko vymedzenej kategórii osôb ochranný „bezpečný prístav“ § 13 vypína a povinná osoba musí posúdenie kolízie s mlčanlivosťou a bezpečnostnými záujmami vykonať samostatne a s plnou zodpovednosťou za výsledok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/58/2025](https://obcan.justice.sk/content/public/item/355f2113-193a-4bb1-a595-5cf35bf0b5c5) — 23. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-58-2025.md)
+  > „Ustanovenie § 9 ods. 3 zákona č. 211/2000 Z. z. pri vedúcom zamestnancovi zamestnávateľa, ktorým je orgán verejnej moci odkazuje na definíciu vedúceho zamestnanca v zmysle zákonníka práce“
+  >
+  > „Pre naplnenie pojmu „vedúci zamestnanec zamestnávateľa, ktorým je orgán verejnej moci“ je teda rozhodujúce to, či tento riadi, organizuje, kontroluje prácu podriadeným zamestnancom, a nie odborná kvalifikácia či činnosť odborného zástupcu, resp. počet osôb vykonávajúci druh konkrétnej pracovnej činnosti“
+- *NSS SR* [6Svk/5/2025](https://obcan.justice.sk/content/public/item/64444fa6-fec1-4787-95d6-d2f50c551232) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-5-2025.md)
+  > „Požadované informácie o služobných hodnoteniach nemajú priamy vplyv na zložky platu príslušníka Policajného zboru a na základe samotných týchto údajov nemožno vyčísliť výšku odmeny, prípadne inej zložky platu dotknutých osôb. Požadované služobné hodnotenia len môžu tvoriť jeden z podkladov pre rozhodovanie vo veciach služobného pomeru uskutočneného nadriadeným, vrátane rozhodovania vo veciach priznávania odmien, čo nemôže napĺňať atribúty stanovené § 9 ods. 3 písm. g/ zákona č. 211/2000 Z.z.“
+
 ### § 10 — Ochrana obchodného tajomstva
 
 > **§ 10**
@@ -479,6 +522,14 @@ Odsek 4 zavádza osobitné, prísnejšie obmedzenie pre podskupinu osôb v posta
 Prvé dva okruhy chránia verejný záujem na ochrane zdravia, kultúrneho a prírodného dedičstva a životného prostredia (vrátane informácií o jeho znečisťovaní) – tu zákon uprednostňuje verejný záujem na informovanosti o rizikách pred súkromným záujmom na utajení. Tretí a štvrtý okruh sú priamo previazané s ostatnými transparentnostnými mechanizmami zákona – informácie získané za verejné prostriedky alebo týkajúce sa nakladania s verejným majetkom (rovnaká formulácia ako v § 5a a § 3 ods. 2), ako aj informácie o štátnej pomoci a informácie, ktoré je povinná sprístupniť zdravotná poisťovňa podľa zúženého rozsahu § 3 ods. 2. Zmyslom tejto väzby je zabrániť tomu, aby označenie informácie za obchodné tajomstvo slúžilo ako obchádzková cesta okolo transparentnosti nakladania s verejnými zdrojmi, ktorú zákon inak dôsledne presadzuje.
 
 Odsek 3 dopĺňa rovnaké pravidlo, aké pozná § 8 ods. 2 vo vzťahu k bankovému tajomstvu – zverejnenie povinne zverejňovanej zmluvy podľa § 5a sa nepovažuje za porušenie ani ohrozenie obchodného tajomstva. Táto výslovná výnimka je nevyhnutná, pretože práve zmluvy uzatvárané povinnými osobami v hospodárskej súťaži (napríklad dodávateľské zmluvy) často obsahujú informácie, ktoré by ich zmluvný partner inak označil za obchodné tajomstvo – zákon touto úpravou jednoznačne uprednostňuje verejný záujem na kontrole zmlúv financovaných z verejných zdrojov pred súkromným záujmom zmluvného partnera na utajení obchodných podmienok, s výnimkou tých zložiek zmluvy, ktoré § 5a ods. 4 z povinného zverejňovania vyníma priamo.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžik/6/2019](https://obcan.justice.sk/content/public/item/3b83f2c6-0142-4014-a1ac-ca90b99c65b1) — 18. 12. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžik-6-2019.md)
+  > „Najvyšší súd považuje, aj v kontexte predchádzajúceho bodu tohto rozhodnutia, ďalej za potrebné uviesť, že jednotlivé zákonné obmedzenia práva na informácie je nutné vykladať reštriktívne. To znamená, že právo na informácie vo svojich podobách (bod 39) podlieha výnimkám (§ 8 až § 11 zákona č. 211/2000 Z.z.), ktoré však musia byť úzko interpretované, pričom nevyhnutnosť každého obmedzenia musí byť riadne a presvedčivo preukázaná.“
+  >
+  > „Z uvedeného je zrejmé, že vždy je nutné jednoznačne zistiť nevyhnutnosť a konkrétne dôvody vedúce k obmedzeniu práva na informácie a posúdiť, či by obmedzením tohto práva nedošlo k neprimeranému ohrozeniu záujmov chránených inými predpismi, alebo zásahu do práv iných osôb.“
+  *Poznámka:* Výklad sa týka všetkých výnimiek podľa § 8 až 11, teda aj ochrany obchodného tajomstva.
 
 ### § 11 — Ďalšie obmedzenia prístupu k informáciám
 
@@ -569,6 +620,13 @@ Odsek 2 tento priestor na obmedzenie výrazne zužuje tam, kde ide o informácie
 
 Odsek 2 rieši dôležitú výkladovú otázku vzťahu medzi povinným (aktívnym) zverejňovaním podľa § 5a a § 5b a sprístupňovaním na žiadosť – vyjasňuje, že samotná skutočnosť, že informácia je obsiahnutá v zmluve, ktorá nespĺňa podmienky povinne zverejňovanej zmluvy podľa § 5a (písmeno a), alebo v zmluve, pri ktorej sa namiesto celého textu zverejňuje iba informácia o jej uzatvorení podľa § 5a ods. 3 (písmeno b), alebo že ide o údaj o objednávke či faktúre, ktorý nepodlieha povinnému zverejňovaniu podľa § 5b (písmeno c), sama osebe nezakladá dôvod na odmietnutie sprístupnenia tejto informácie na základe individuálnej žiadosti. Toto ustanovenie tak bráni nesprávnemu (opačnému) výkladu, podľa ktorého by absencia zákonnej povinnosti aktívne zverejniť určitú zmluvu alebo doklad mala byť automaticky chápaná ako dôvod na jej nesprístupnenie na žiadosť – režim povinného zverejňovania a režim sprístupňovania na žiadosť sú totiž koncepčne samostatné a vzájomne sa nevylučujú.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžik/3/2018](https://obcan.justice.sk/content/public/item/f6c994c7-a6f9-47fa-8b51-bd4f4d136624) — 30. 4. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžik-3-2018.md)
+  > „Kasačný súd poukazuje na to, že ustanovenie § 12 zákona č. 211/2000 Z.z. je premietnutím ústavnej požiadavky minimalizácie zásahu do základného práva na informácie. Z druhej vety citovaného zákonného ustanovenia vyplýva princíp dočasnosti ochrany informácií, čo znamená, že ak informácia prestane byť podľa zákona chránenou, nie je možné, aby ju povinná osoba naďalej odmietala sprístupniť.“
+- *NSS SR* [4Svk/11/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 24. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-11-2025.md)
+  > „S cieľom zachovania informačnej povinnosti povinnej osoby a aj práva na prístup k informáciám oprávnenej osoby je nevyhnutné v ďalšom štádiu skúmať, či informáciu ako takú možno sprístupniť v obmedzenom rozsahu podľa § 9, § 11 a § 12 zákona č. 211/2000 Z. z. Ak informáciu nemožno sprístupniť ani v obmedzenom rozsahu, potom povinná osoba informáciu nesprístupní podľa § 8, § 10, § 11. Spoločným menovateľom pre čiastočné alebo úplné obmedzenie práva na informácie je, že sú odôvodnené v súlade so zákonom (test legality) a s cieľom sledovaným zákonom (test legitimity) za súčasného zohľadnenia podstaty a zmyslu práva na informácie.“
+
 ### § 13 — Vylúčenie porušenia mlčanlivosti
 
 > **§ 13**
@@ -609,3 +667,10 @@ Odsek 3 upravuje postup pri neúplnej žiadosti – namiesto priameho odmietnuti
 
 Odsek 4 stanovuje okamih, ktorý je rozhodujúci pre plynutie procesných lehôt – žiadosť je podaná dňom, keď bola oznámená povinnej osobe príslušnej vo veci konať (nie napríklad dňom odoslania alebo dňom doručenia nepríslušnej osobe). Odsek 5 napokon ukladá povinnej osobe povinnosť na žiadosť žiadateľa písomne potvrdiť podanie žiadosti a súčasne oznámiť predpokladanú výšku úhrady za sprístupnenie informácie podľa § 21 ods. 1 prvej vety – toto ustanovenie prepája procesnú úpravu podávania žiadostí s hmotnoprávnou (mimo tejto kapitoly upravenou) reguláciou úhrad nákladov za sprístupnenie informácie a slúži transparentnosti a predvídateľnosti nákladov na strane žiadateľa už v úvodnej fáze vybavovania žiadosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/2/2022](https://obcan.justice.sk/content/public/item/36f60a7a-b80c-409a-8506-6272923899fe) — 24. 5. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-2-2022.md)
+  > „Žalovaný mal vyhodnotiť každú jednu otázku jednotlivo a pokiaľ čo i len jedna otázka (žiadaná informácia) vzhľadom na svoje obsahové zameranie dosiahla kvalifikovaný stupeň informácie na účely zákona č. 211/2000 Z. z. žalovaný mal postupovať striktne podľa menovaného zákona. V takom prípade totiž pôjde o riadnu žiadosť o sprístupnenie informácií podľa § 14 zákona č. 211/2000 Z. z. a v režime Správneho poriadku o návrh na začatie konania na úseku slobodného prístupu k informáciám, a ako také by malo byť aj zákonom predpokladaným spôsobom ukončené.“
+- *NS SR* [6Sžo/121/2015](https://obcan.justice.sk/content/public/item/02678c00-a976-4ee3-8e10-682bbe8d1948) — 22. 2. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-121-2015.md)
+  > „Na druhej strane však žalovaná mohla a mala vyvinúť väčšiu aktivitu (aj s poukazom na ustanovenie § 14 ods. 3 zákona č. 211/2000 Z.z.) a v súčinnosti so žalobkyňou ustáliť skutočný predmet žiadosti o poskytnutie informácie“
+  *Poznámka:* Súd tu reagoval na žiadosť, ktorá neoznačila požadovanú informáciu úplne presne a nezameniteľne.
