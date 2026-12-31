@@ -16,6 +16,10 @@
 
 > „Treba opakovane zdôrazniť, že inštitút fiktívneho rozhodnutia je subsidiárnym, umelo vytvoreným inštitútom, existencia ktorého je podmienená neexistenciou reálneho a objektívne rozpoznateľného rozhodnutia“
 
+## Výklad a súvislosti
+
+**Dve otázky pri fikcii rozhodnutia.** Najprv treba určiť, od ktorého okamihu plynie lehota odvolacieho orgánu (body 47 až 50). Potom treba preveriť, či existuje skutočné rozhodnutie. V bode 59 súd vychádzal z existencie rozhodnutia zo 16. septembra 2020. Z tohto dôvodu nevidel priestor pre tvrdenú fikciu. Rozsudok krajského súdu zrušil a vec vrátil na ďalšie konanie.
+
 ## Citované v komentári
 
 - § 19 — Opravné prostriedky — [02-chapter.md](../02-chapter.md)

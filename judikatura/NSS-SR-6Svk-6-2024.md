@@ -16,6 +16,10 @@
 
 > „O vytvorenie novej informácie však nepôjde v prípade, kedy v súvislosti s vybavením príslušnej žiadosti sa vyžaduje vyhľadávanie vo viacerých dokumentoch, čo býva pomerne často spojené s časovou náročnosťou, nakoľko takéto prekážky predpokladajú použitie inštitútu predĺženia lehoty na sprístupnenie informácie, tak ako to predpokladá § 17 ods. 2 zákona č. 211/2000 Z.z.“
 
+## Výklad a súvislosti
+
+**Rozsah práce a povaha výsledku.** Pri mechanickom vyhľadaní údajov vo viacerých dokumentoch súd poukázal na možnosť predĺženia lehoty. V prejednanej veci však orgány neviedli evidenciu žalôb podľa požadovaných kritérií a potrebné operácie by vytvorili novú informáciu. NSS SR preto kasačnú sťažnosť zamietol (body 32 až 35).
+
 ## Citované v komentári
 
 - § 17 — Lehoty na vybavenie žiadosti — [02-chapter.md](../02-chapter.md)

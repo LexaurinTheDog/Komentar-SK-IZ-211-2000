@@ -1,6 +1,6 @@
 # Judikatúra citovaná v komentári (IZ-211-2000)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 22 rozhodnutí, 25 citácií pri 14 z 49 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 27 rozhodnutí a 30 citácií pri 15 zo 49 komentovaných ustanovení vrátane staršieho výberu.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
@@ -28,6 +28,10 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 22 rozhodnutí,
 | NSS SR | [6Svk/6/2024](NSS-SR-6Svk-6-2024.md) | 27. 6. 2024 | rozsudok | § 17 | [NSS-SR-6Svk-6-2024.md](NSS-SR-6Svk-6-2024.md) |
 | NSS SR | [7Svk/11/2023](NSS-SR-7Svk-11-2023.md) | 30. 5. 2024 | rozsudok | § 8 | [NSS-SR-7Svk-11-2023.md](NSS-SR-7Svk-11-2023.md) |
 | NSS SR | [7Svk/28/2025](NSS-SR-7Svk-28-2025.md) | 25. 2. 2026 | uznesenie | § 18 | [NSS-SR-7Svk-28-2025.md](NSS-SR-7Svk-28-2025.md) |
+| NS SR | [6Sži/6/2013](NS-SR-6Sži-6-2013.md) | 19. 3. 2014 | rozsudok | § 19 | [NS-SR-6Sži-6-2013.md](NS-SR-6Sži-6-2013.md) |
+| NSS SR | [2Svk/12/2023](NSS-SR-2Svk-12-2023.md) | 21. 2. 2025 | rozsudok | § 11 | [NSS-SR-2Svk-12-2023.md](NSS-SR-2Svk-12-2023.md) |
+| NSS SR | [4Svk/47/2023](NSS-SR-4Svk-47-2023.md) | 30. 7. 2024 | rozsudok | § 18 | [NSS-SR-4Svk-47-2023.md](NSS-SR-4Svk-47-2023.md) |
+| NSS SR | [5Sžik/2/2020](NSS-SR-5Sžik-2-2020.md) | 28. 9. 2022 | rozsudok | § 3 | [NSS-SR-5Sžik-2-2020.md](NSS-SR-5Sžik-2-2020.md) |
 
 ## Starší výber judikatúry
 

@@ -99,6 +99,8 @@ Tretí odsek kladie na povinnú osobu procesnú povinnosť informovať žiadate�
 - *NSS SR* [6Svk/6/2024](https://obcan.justice.sk/content/public/item/407b371d-8c9e-4f20-b887-3eb4444d1b01) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-6-2024.md)
   > „O vytvorenie novej informácie však nepôjde v prípade, kedy v súvislosti s vybavením príslušnej žiadosti sa vyžaduje vyhľadávanie vo viacerých dokumentoch, čo býva pomerne často spojené s časovou náročnosťou, nakoľko takéto prekážky predpokladajú použitie inštitútu predĺženia lehoty na sprístupnenie informácie, tak ako to predpokladá § 17 ods. 2 zákona č. 211/2000 Z.z.“
 
+  **Rozsah práce a povaha výsledku.** Pri mechanickom vyhľadaní údajov vo viacerých dokumentoch súd poukázal na možnosť predĺženia lehoty. V prejednanej veci však orgány neviedli evidenciu žalôb podľa požadovaných kritérií a potrebné operácie by vytvorili novú informáciu. NSS SR preto kasačnú sťažnosť zamietol (body 32 až 35).
+
 ### § 18 — Vybavenie žiadosti a vydanie rozhodnutia
 
 > **§ 18**
@@ -138,6 +140,11 @@ Nadriadená alebo kontrolujúca povinná osoba je pri rozhodovaní o podnete ča
 - *NS SR* [8Sžik/1/2020](https://obcan.justice.sk/content/public/item/76cc3254-a845-42b1-ae58-87d884ba8a6c) — 27. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Sžik-1-2020.md)
   > „Podľa názoru kasačného súdu, vzhľadom na vyššie uvedené skutočnosti nejde o rozhodnutie v zmysle § 18 ods. 2 zákona č. 211/2000 Z.z. v spojení s § 47 Správneho poriadku, ak povinná osoba oznámi žiadateľovi elektronickou poštou ( emailom ), ako tomu bolo v predmetnom prípade ( príp. telefonicky ), že mu informácie nesprístupní a prípadne aj uvedie dôvody nesprístupnenia informácii. Rozhodnutie sa totiž vyznačuje tým, že je obsiahnuté na listine. V takomto prípade sa táto odpoveď neberie do úvahy a predpokladá sa, že povinná osoba nevydala písomné rozhodnutie ( § 18 ods. 2 zákona č. 211/2000 Z.z. ), v dôsledku čoho po uplynutí zákonnej lehoty vzniká fikcia zamietavého rozhodnutia“
 
+- *NSS SR* [4Svk/47/2023](https://obcan.justice.sk/content/public/item/f947ca4e-b44c-4050-a393-308f4c7d1bcb) — 30. 7. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-47-2023.md)
+  > „V tejto súvislosti kasačný súd dopĺňa, že na plynutí lehôt, na základe ktorých vzniká fikcia negatívneho rozhodnutia, nemení nič ani to, či, resp. ako podrobne je žiadateľ informovaný o tom, že jeho žiadosť bude vybavená cez inštitút nahliadnutia do spisu podľa § 69 Trestného poriadku.“
+
+  **Odkaz na nahliadnutie do spisu.** Rozhodujúce bolo, že orgán dostal riadnu žiadosť podľa zákona o slobode informácií. Oznámenie o jej vybavení prostredníctvom nahliadnutia do trestného spisu samo osebe neukončilo začaté konanie ani nezastavilo plynutie lehôt. NSS SR kasačnú sťažnosť zamietol (body 47 až 54). Záver sa týka vybavenia žiadosti a sám osebe nezakladá nárok na celý obsah spisu.
+
 ### § 19 — Opravné prostriedky
 
 > **§ 19**
@@ -162,12 +169,21 @@ Odvolací orgán má na rozhodnutie tiež 15 dní. Vecne môže buď odvolaniu v
 
 - *NSS SR* [6Svk/23/2024](https://obcan.justice.sk/content/public/item/7f103b19-3c1b-4ebf-bd8d-de7077541cfe) — 18. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Svk-23-2024.md)
   > „Až v tomto okamihu, po predložení veci odvolaciemu orgánu, začína odvolaciemu orgánu plynúť 15-dňová lehota na rozhodnutie o odvolaní zakotvená v § 19 ods. 3 zákona č. 211/2000 Z. z., pretože až v tomto štádiu odvolacieho konania sa uplatní zásada lex specialis derogat legi generali (osobitný zákon alebo ustanovenie ruší všeobecný zákon alebo ustanovenie). Inak povedané, odvolací správny orgán je povinný o odvolaní rozhodnúť v lehote 15 dní od jeho doručenia od prvostupňového správneho orgánu, ktorý už prípadne vykonal potrebné úkony v zmysle § 57 ods. 1 Správneho poriadku v spojení s § 22 ods. 1 zákona č. 211/2000 Z. z.“
+
+  **Predloženie veci odvolaciemu orgánu.** Pri rekonštrukcii priebehu konania treba zo spisu samostatne zistiť, kedy bolo odvolanie podané a kedy ho povinná osoba predložila odvolaciemu orgánu. Citovaný výklad viaže začiatok pätnásťdňovej lehoty na druhý z týchto okamihov. Porovnaj aj body 47 a 48 rozsudku 4Svk/8/2023.
 - *NS SR* [7Sžik/1/2020](https://obcan.justice.sk/content/public/item/c08c1a2c-dfe3-48f9-a1ee-bb729ae05405) — 30. 6. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžik-1-2020.md)
   > „Tak ako už bolo judikované možno opätovne zdôrazniť, že účelom zavedenia inštitútu fiktívneho rozhodnutia (§ 18 ods. 3 a § 19 ods. 3 zákona č. 211/2000 Z. z. o slobodnom prístupe k informáciám) nebolo „legalizovať" nečinnosť povinných osôb pri rozhodovaní o žiadostiach podľa tohto zákona, ale poskytnúť ochranu tomu, kto sa obrátil so žiadosťou na povinnú osobu o sprístupnenie informácií. Fikcia rozhodnutia predstavuje reálnu neexistenciu rozhodnutia a je nástrojom proti nečinnosti povinnej osoby.“
   >
   > „Nemožno však opomínať skutočnosť, že konanie podľa zákona o slobodnom prístupe k informáciám je dvojinštančné, a preto nemožno vydanie vecného rozhodnutia (hoci prvostupňového) vo veci považovať za postačujúce.“
 - *NSS SR* [4Svk/8/2023](https://obcan.justice.sk/content/public/item/e49bc586-e1b6-4197-9479-2f49def14674) — 30. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-8-2023.md)
   > „Treba opakovane zdôrazniť, že inštitút fiktívneho rozhodnutia je subsidiárnym, umelo vytvoreným inštitútom, existencia ktorého je podmienená neexistenciou reálneho a objektívne rozpoznateľného rozhodnutia“
+
+  **Dve otázky pri fikcii rozhodnutia.** Najprv treba určiť, od ktorého okamihu plynie lehota odvolacieho orgánu (body 47 až 50). Potom treba preveriť, či existuje skutočné rozhodnutie. V bode 59 súd vychádzal z existencie rozhodnutia zo 16. septembra 2020. Z tohto dôvodu nevidel priestor pre tvrdenú fikciu. Rozsudok krajského súdu zrušil a vec vrátil na ďalšie konanie.
+
+- *NS SR* [6Sži/6/2013](https://obcan.justice.sk/content/public/item/7e802b86-6f10-4d67-ab44-9e6b3e9dd89c) — 19. 3. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sži-6-2013.md)
+  > „Za stavu, že o rozklade žalobcu proti prvostupňovému rozhodnutiu správneho orgánu rozhodoval totožný orgán, aj podľa názoru odvolacieho súdu, lehota na rozhodnutie o rozklade začala plynúť odo dňa doručenia rozkladu do podateľne ústredného orgánu štátnej správy.“
+
+  **Historický výklad rozkladu.** NS SR potvrdil rozsudok krajského súdu vo veci samej. Pri rozhodovaní v rámci toho istého ústredného orgánu počítal lehotu od doručenia rozkladu do podateľne. NSS SR v rozsudku 3Svk/37/2025 (bod 18) označil tento výklad za prekonaný a odkázal na rozsudok 4Svk/8/2023. Pri posudzovaní vzniku fikcie preto treba rozlíšiť prijatie opravného prostriedku povinnou osobou a jeho predloženie orgánu, ktorý o ňom rozhoduje.
 
 ### § 20 — Evidencia žiadostí
 

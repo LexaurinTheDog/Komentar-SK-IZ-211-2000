@@ -14,9 +14,13 @@
 
 **K § 7 — Odkaz na zverejnenú informáciu:**
 
-> „Obmedzenie sprístupnenia informácie v zmysle § 11 ods. 1 písm. b/ zákona č. 211/2000 Z. z. má slúžiť na zamedzenie nadmernej administratívnej záťaži povinnej osoby a umožňuje jej odmietnuť sprístupnenie informácií zverejňovaných touto povinnou osobou podľa osobitného zákona. Postihuje odlišné situácie ako § 7 zákona č. 211/2000 Z. z., ktorý predpokladá informovanie o zverejnení informácií a dáva žiadateľovi možnosť trvať na sprístupnení informácií. Zákon č. 211/2000 Z. z. teda podľa § 7 umožňuje sprístupnenie informácií zverejňovaných povinnou osobou podľa § 5 a 6 zákona č. 211/2000 Z. z. a iných informácií, ktoré už zverejnila povinná osoba dobrovoľne a na druhej strane podľa tohto ustanovenia zavádza obmedzenie práva na informácie, ak už boli (a naďalej sú) zverejnené povinnou osobou podľa osobitného zákona.“
+> „Obmedzenie sprístupnenia informácie v zmysle § 11 ods. 1 písm. b/ zákona č. 211/2000 Z. z. má slúžiť na zamedzenie nadmernej administratívnej záťaži povinnej osoby a umožňuje jej odmietnuť sprístupnenie informácií zverejňovaných touto povinnou osobou podľa osobitného zákona. Postihuje odlišné situácie ako § 7 zákona č. 211/2000 Z. z., ktorý predpokladá informovanie o zverejnení informácií a dáva žiadateľovi možnosť trvať na sprístupnení informácií. Zákon č. 211/2000 Z. z. teda podľa § 7 umožňuje sprístupnenie informácií - zverejňovaných povinnou osobou podľa § 5 a 6 zákona č. 211/2000 Z. z. a iných informácií, ktoré už zverejnila povinná osoba dobrovoľne a na druhej strane podľa tohto ustanovenia zavádza obmedzenie práva na informácie, ak už boli (a naďalej sú) zverejnené povinnou osobou podľa osobitného zákona.“
 
 *Poznámka:* Súd tu preberá výklad z komentárovej literatúry (Ikrényi a kol., 2015), na ktorú výslovne odkazuje.
+
+## Výklad a súvislosti
+
+**Rozlíšenie dvoch spôsobov zverejnenia.** Pri použití § 7 môže žiadateľ podľa bodu 24 trvať na sprístupnení. Pri odmietnutí podľa § 11 ods. 1 písm. b) treba doložiť, podľa ktorého osobitného zákona, kde a ako povinná osoba údaje zverejňuje, prípadne aj kedy. V preskúmavaných rozhodnutiach takéto vysvetlenie chýbalo (bod 26). NSS SR rozsudok krajského súdu zrušil a vec mu vrátil.
 
 ## Citované v komentári
 

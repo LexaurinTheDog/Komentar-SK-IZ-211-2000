@@ -16,6 +16,10 @@
 
 > „Až v tomto okamihu, po predložení veci odvolaciemu orgánu, začína odvolaciemu orgánu plynúť 15-dňová lehota na rozhodnutie o odvolaní zakotvená v § 19 ods. 3 zákona č. 211/2000 Z. z., pretože až v tomto štádiu odvolacieho konania sa uplatní zásada lex specialis derogat legi generali (osobitný zákon alebo ustanovenie ruší všeobecný zákon alebo ustanovenie). Inak povedané, odvolací správny orgán je povinný o odvolaní rozhodnúť v lehote 15 dní od jeho doručenia od prvostupňového správneho orgánu, ktorý už prípadne vykonal potrebné úkony v zmysle § 57 ods. 1 Správneho poriadku v spojení s § 22 ods. 1 zákona č. 211/2000 Z. z.“
 
+## Výklad a súvislosti
+
+**Predloženie veci odvolaciemu orgánu.** Pri rekonštrukcii priebehu konania treba zo spisu samostatne zistiť, kedy bolo odvolanie podané a kedy ho povinná osoba predložila odvolaciemu orgánu. Citovaný výklad viaže začiatok pätnásťdňovej lehoty na druhý z týchto okamihov. Porovnaj aj body 47 a 48 rozsudku 4Svk/8/2023.
+
 ## Citované v komentári
 
 - § 19 — Opravné prostriedky — [02-chapter.md](../02-chapter.md)
