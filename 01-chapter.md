@@ -97,6 +97,13 @@ Odsek 5 rieši otázku ďalšieho šírenia raz získanej informácie. Základn�
 - *NSS SR* [4Sžik/2/2020](https://obcan.justice.sk/content/public/item/148b9fc9-0d45-44d1-af53-9ea2286e73f5) — 29. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžik-2-2020.md)
   > „Kasačný súd sa musí prikloniť k názoru krajského súdu, ktorý správne posúdil, že sťažovateľka žiadala o poskytnutie informácií, ktoré boli v čase podania žiadosti neznámymi skutočnosťami, povinná osoba ich nemala v dispozícii a musela by ich vyhľadať a spracovať, pričom s odkazom na ustanovenia § 3 ods. 1 a 3 zákona č. 211/2000 Z.z. jej povinnosť vytvárať nové informácie na základe sťažovateľkou naformulovaných požiadaviek neukladá.“
 
+  **Čo už má povinná osoba k dispozícii.** Záver o neexistujúcej databáze v bodoch 24 a 25 treba čítať spolu s rozlíšením v rozsudku 6Svk/6/2024 (body 32 až 35). Východiskom je obsah požadovanej odpovede. Samotná potreba vyhľadať už zaznamenané údaje vo viacerých podkladoch ešte neznamená vytvorenie novej informácie.
+
+- *NSS SR* [5Sžik/2/2020](https://obcan.justice.sk/content/public/item/b2c35bf8-0872-460d-b798-a504958817e3) — 28. 9. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžik-2-2020.md)
+  > „Z úradnej činnosti súdov je známe, že okresné súdy nevedú osobitný prehľad o ustanovených advokátoch.“
+
+  **Nevedená štatistika.** Súd v tejto veci vychádzal zo zistenia, že okresný súd osobitný prehľad ustanovených advokátov neviedol a nemal povinnosť ho viesť. Vyhovenie žiadosti by vyžadovalo vytvorenie novej informácie (body 28 a 29). NSS SR kasačnú sťažnosť zamietol. Odkaz na bod 20 rozsudku 4Sžik/2/2020 v bode 30 sa týka spôsobu vymedzenia odklonu od ustálenej praxe. Hmotnoprávnu otázku existencie informácie rieši rozsudok 4Sžik/2/2020 v bodoch 24 a 25.
+
 ### § 4 — Vymedzenie niektorých pojmov
 
 > **§ 4**
@@ -305,6 +312,10 @@ Odsek 5 obsahuje pomerne rozsiahly, taxatívny výpočet dvadsiatich typov zmlú
 
 Zvyšné odseky upravujú procesnú stránku zverejňovania: povinnosť zaslať zmluvu Úradu vlády SR na zverejnenie v registri (odsek 6 a 7), právnu povahu registra ako informačného systému verejnej správy (odsek 8), náhradný spôsob zverejnenia na webovom sídle povinnej osoby alebo v Obchodnom vestníku, ak sa zmluva nezverejňuje v registri (odsek 9), právo účastníka iniciovať zverejnenie sám, ak povinná osoba do siedmich dní zmluvu nezverejní (odsek 10), právo na písomné potvrdenie o zverejnení a jeho povinný obsah (odseky 11 a 12), pravidlo o rozhodujúcom (prvom) zverejnení pri viacnásobnej publikácii spolu so zodpovednosťou za súlad zverejneného textu so skutočným stavom (odsek 13), minimálnu desaťročnú (respektíve po dobu trvania záväzku) dobu nepretržitého zverejňovania (odsek 14), splnomocnenie na vykonávaciu právnu úpravu nariadením vlády (odsek 15) a napokon rozšírenie režimu povinne zverejňovanej zmluvy aj na zmluvy o poskytovaní regulovaných služieb v tepelnej energetike a vodnom hospodárstve bez ohľadu na výnimku pre bežný obchodný styk (odsek 16) – tento posledný okruh odráža osobitný verejný záujem na kontrole cien a podmienok v odvetviach s prirodzeným monopolom.
 
+**Prílohy chránené daňovým tajomstvom.** V registri bola dostupná zmluva o postúpení daňových nedoplatkov č. 2/2016. Z nezverejnenia príloh pre ochranu daňového tajomstva odvolací súd nevyvodil nezverejnenie celej zmluvy. Pri posúdení jej účinnosti zohľadnil aj osobitnú úpravu v § 86 ods. 8 daňového poriadku (bod 88).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
+
 ### § 5b — Zverejňovanie objednávok a faktúr
 
 > **§ 5b**
@@ -420,8 +431,10 @@ Za § 7 zákon uvádza nadpis oddielu „Obmedzenia prístupu k informáciám“
 - *NS SR* [6Sžo/53/2015](https://obcan.justice.sk/content/public/item/bb8bec9d-c822-414b-8b9f-4ef2b1c8d905) — 26. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-53-2015.md)
   > „odvolací súd sa stotožnil s názorom krajského súdu, že sa jedná o štandardné žiadosti o poskytnutie informácií vyplývajúce zo všeobecne platných právnych predpisov, resp. vnútorných predpisov žalovaného, čo bolo v konečnom dôsledku uvedené aj v preskúmavaných rozhodnutiach samotným žalovaným a preto, ak žalobca na sprístupnení týchto informácií trval a tieto mali byť aj podľa obsahu preskúmavaných rozhodnutí verejne prístupné na webovom sídle Univerzity Komenského v Bratislave, tak potom bolo povinnosťou žalovaného tieto informácie žalobcovi v adekvátnom rozsahu poskytnúť v zmysle § 7 ods. 2 zákona č. 211/2000 Z.z.. Dané informácie totižto mohli byť žalobcovi poskytnuté bez nutnosti ich vytvárania alebo spracovávania povinnou osobou.“
 - *NSS SR* [5Sžik/3/2020](https://obcan.justice.sk/content/public/item/ed5233f7-7912-45ba-83b7-df3ac460df6f) — 16. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžik-3-2020.md)
-  > „Obmedzenie sprístupnenia informácie v zmysle § 11 ods. 1 písm. b/ zákona č. 211/2000 Z. z. má slúžiť na zamedzenie nadmernej administratívnej záťaži povinnej osoby a umožňuje jej odmietnuť sprístupnenie informácií zverejňovaných touto povinnou osobou podľa osobitného zákona. Postihuje odlišné situácie ako § 7 zákona č. 211/2000 Z. z., ktorý predpokladá informovanie o zverejnení informácií a dáva žiadateľovi možnosť trvať na sprístupnení informácií. Zákon č. 211/2000 Z. z. teda podľa § 7 umožňuje sprístupnenie informácií zverejňovaných povinnou osobou podľa § 5 a 6 zákona č. 211/2000 Z. z. a iných informácií, ktoré už zverejnila povinná osoba dobrovoľne a na druhej strane podľa tohto ustanovenia zavádza obmedzenie práva na informácie, ak už boli (a naďalej sú) zverejnené povinnou osobou podľa osobitného zákona.“
+  > „Obmedzenie sprístupnenia informácie v zmysle § 11 ods. 1 písm. b/ zákona č. 211/2000 Z. z. má slúžiť na zamedzenie nadmernej administratívnej záťaži povinnej osoby a umožňuje jej odmietnuť sprístupnenie informácií zverejňovaných touto povinnou osobou podľa osobitného zákona. Postihuje odlišné situácie ako § 7 zákona č. 211/2000 Z. z., ktorý predpokladá informovanie o zverejnení informácií a dáva žiadateľovi možnosť trvať na sprístupnení informácií. Zákon č. 211/2000 Z. z. teda podľa § 7 umožňuje sprístupnenie informácií - zverejňovaných povinnou osobou podľa § 5 a 6 zákona č. 211/2000 Z. z. a iných informácií, ktoré už zverejnila povinná osoba dobrovoľne a na druhej strane podľa tohto ustanovenia zavádza obmedzenie práva na informácie, ak už boli (a naďalej sú) zverejnené povinnou osobou podľa osobitného zákona.“
   *Poznámka:* Súd tu preberá výklad z komentárovej literatúry (Ikrényi a kol., 2015), na ktorú výslovne odkazuje.
+
+  **Rozlíšenie dvoch spôsobov zverejnenia.** Pri použití § 7 môže žiadateľ podľa bodu 24 trvať na sprístupnení. Pri odmietnutí podľa § 11 ods. 1 písm. b) treba doložiť, podľa ktorého osobitného zákona, kde a ako povinná osoba údaje zverejňuje, prípadne aj kedy. V preskúmavaných rozhodnutiach takéto vysvetlenie chýbalo (bod 26). NSS SR rozsudok krajského súdu zrušil a vec mu vrátil.
 
 ### § 8 — Ochrana utajovaných skutočností
 
@@ -569,6 +582,13 @@ Odsek 3 dopĺňa rovnaké pravidlo, aké pozná § 8 ods. 2 vo vzťahu k bankov�
 
 - <a name="jud-sk-159110"></a>*NS SR* [4Sžo/72/2015](https://www.nsud.sk/data/att/76b/660982.a53513.pdf#page=6) — 2016-03-01, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-4Sžo-72-2015.md) · Historická citácia. [Znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2000/211/20160101.html#paragraf-11) sa líši od znenia v komentári.
   > „Účelom ustanovenia § 11 zákona č. 211/2000 Z.z. o slobode informácií je chrániť informácie týkajúce sa (okrem iných) výkonu kontroly orgánov verejnej moci podľa osobitných predpisov.“
+
+  **Žiadosť o celý spis ku kontrole koncentrácie.** Najvyšší súd posúdil kontrolu koncentrácií ako výkon kontroly orgánom verejnej moci podľa vtedajšieho § 11 ods. 1 písm. h). Odlišoval informácie o priebehu kontroly od informácií o rozhodnutí alebo inom výsledku. Potvrdil zamietnutie žiadosti v rozsahu ďalších požadovaných podkladov. Pri použití tohto záveru treba osobitne posúdiť neskorší § 11 ods. 4 o informáciách vzniknutých pred začatím kontroly. [S. 6](https://www.nsud.sk/data/att/76b/660982.a53513.pdf#page=6)
+
+- *NSS SR* [2Svk/12/2023](https://obcan.justice.sk/content/public/item/d595478f-7912-47b8-a8f7-c8960e603f48) — 21. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-12-2023.md)
+  > „So zreteľom na všetky uvedené skutočnosti neobstojí záver, že pokiaľ katastrálny zákon upravuje sprístupňovaní informácií, nie je možné požadovať informácie v právnom režime zákona o slobode informácií.“
+
+  **Prístup k údajom katastra.** Samotná existencia osobitného režimu sprístupňovania údajov katastra podľa NSS SR nevylučovala vybavenie žiadosti podľa zákona o slobode informácií. Pri odkaze na § 11 ods. 1 písm. b) má povinná osoba konkretizovať právny základ a spôsob zverejnenia (body 16 až 19). Súd zmenil rozsudok krajského súdu, zrušil rozhodnutie žalovaného a vec mu vrátil. O sprístupnení požadovaných údajov priamo nerozhodol. V bode 16 je uvedená značka 5Sžik/3/2021, kým body 19 a 20 odkazujú na 5Sžik/3/2020. Citovaná úvaha o zverejnení zodpovedá bodu 26 rozsudku 5Sžik/3/2020 zo 16. decembra 2021.
 
 **Výklad:**
 

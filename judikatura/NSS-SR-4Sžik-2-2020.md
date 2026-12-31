@@ -16,6 +16,10 @@
 
 > „Kasačný súd sa musí prikloniť k názoru krajského súdu, ktorý správne posúdil, že sťažovateľka žiadala o poskytnutie informácií, ktoré boli v čase podania žiadosti neznámymi skutočnosťami, povinná osoba ich nemala v dispozícii a musela by ich vyhľadať a spracovať, pričom s odkazom na ustanovenia § 3 ods. 1 a 3 zákona č. 211/2000 Z.z. jej povinnosť vytvárať nové informácie na základe sťažovateľkou naformulovaných požiadaviek neukladá.“
 
+## Výklad a súvislosti
+
+**Čo už má povinná osoba k dispozícii.** Záver o neexistujúcej databáze v bodoch 24 a 25 treba čítať spolu s rozlíšením v rozsudku 6Svk/6/2024 (body 32 až 35). Východiskom je obsah požadovanej odpovede. Samotná potreba vyhľadať už zaznamenané údaje vo viacerých podkladoch ešte neznamená vytvorenie novej informácie.
+
 ## Citované v komentári
 
 - § 3 — Právo na informácie a jeho hranice — [01-chapter.md](../01-chapter.md)

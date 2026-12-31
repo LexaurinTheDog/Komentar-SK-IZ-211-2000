@@ -86,6 +86,8 @@ Odsek 3 spresňuje rozsah pôsobnosti celej skupiny ustanovení o opakovanom pou
   >
   > „Podľa názoru najvyššieho správneho súdu zmienená subsidiárna aplikácia správneho poriadku aj na konanie podľa zákona č. 211/2000 Z. z. je v súlade s princípom dobrej verejnej správy.“
 
+  **Pôvod citácie a časová nezrovnalosť.** V bode 18 NSS SR preberá odôvodnenie rozsudku 4Svk/8/2023 a výklad v rozhodnutí 6Sži/6/2013 označuje za prekonaný. V bodoch 19 a 20 uzavrel, že fikcia nevznikla, a rozsudok správneho súdu zrušil. Bod 19 uvádza predloženie odvolania komisii 29. júna 2023 a rozhodnutie 3. augusta 2023. Medzi týmito dátumami je 35 dní. Bod 4 opisuje oznámenie z 28. júla 2023 o doručení odvolania komisii. Dátum oznámenia sám nepreukazuje deň doručenia. Z uvedených údajov nemožno spoľahlivo overiť výpočet pätnásťdňovej lehoty podľa § 19 ods. 3.
+
 ### § 22a — Transpozičné ustanovenie
 
 > **§ 22a**
